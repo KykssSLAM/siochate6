@@ -1,0 +1,23 @@
+# Dépendances & builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Fichiers locaux / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
